@@ -1,0 +1,8 @@
+numpy
+librosa
+soundfile
+noisereduce
+matplotlib
+pandas
+pytest
+# Add BirdNET package or TensorFlow/PyTorch once Member A picks the model
