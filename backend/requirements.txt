@@ -1,5 +1,7 @@
-flask
-flask-cors
-flask-sqlalchemy
-pandas
-pytest
+Flask>=3.0
+Flask-SQLAlchemy>=3.1
+# Pinned below 2.1: version 2.1 needs a compiled module that some Windows
+# security policies block. 2.0.x falls back to plain Python automatically.
+SQLAlchemy>=2.0,<2.1
+Flask-Cors>=4.0
+pytest>=8.0
